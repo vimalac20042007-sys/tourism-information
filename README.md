@@ -59,6 +59,6 @@ tourist-information/
 
 ## 👩‍💻 Developed By
 
-Joshika L.
+Vimala C
 
 A beginner-friendly Web Development project.
